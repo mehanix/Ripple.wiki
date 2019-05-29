@@ -16,3 +16,4 @@
                 * numeTopic:string, numele topicului din care face parte
                 * imagini:array de string
                 * paragrafe:array de string
+                * titlu:string
