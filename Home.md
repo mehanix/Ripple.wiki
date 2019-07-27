@@ -1,3 +1,6 @@
+
+# Bine ai venit pe pagina de wiki a proiectului Ripple!
+
 _Ripple_ este o aplicatie de Android ce are ca scop ajutarea oamenilor de a invata lucruri noi in fiecare zi, despre subiectele ce ii intereseaza.
 
 * Alege unul (sau mai multe!) subiecte
