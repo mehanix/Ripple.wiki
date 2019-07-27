@@ -1,1 +1,0 @@
-Aici veti gasi informatii despre functionalitatea aplicatiei!
