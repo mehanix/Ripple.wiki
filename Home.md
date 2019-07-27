@@ -1,3 +1,4 @@
+![Ripple](https://i.imgur.com/D2hkWTL.png)
 
 # Bine ai venit pe pagina de wiki a proiectului Ripple!
 
